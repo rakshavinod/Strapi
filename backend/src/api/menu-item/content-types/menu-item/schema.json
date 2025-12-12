@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "menu_items",
+  "info": {
+    "singularName": "menu-item",
+    "pluralName": "menu-items",
+    "displayName": "menu-item"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "menu_label": {
+      "type": "string"
+    },
+    "menu_desc": {
+      "type": "text"
+    },
+    "uid": {
+      "type": "uid",
+      "targetField": "menu_label"
+    },
+    "icon_url": {
+      "type": "string"
+    }
+  }
+}
